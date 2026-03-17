@@ -14,10 +14,10 @@ Aplicativo de controle de hábitos diários desenvolvido com React, Redux Toolki
 
 ## Tecnologias
 
-- React 19
+- React
 - Redux Toolkit
 - TypeScript
-- Material UI v7
+- Material UI
 - Vite
 
 ## Estrutura do projeto
